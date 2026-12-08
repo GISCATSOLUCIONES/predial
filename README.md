@@ -80,3 +80,9 @@ Consulta devuelve:
 
 ## Importante para la entrega académica
 El código por sí solo NO sustituye los artefactos documentales exigidos. Debes integrar en el PDF los diagramas UML, C4 (contexto/contenedores/componentes), ADR formales, DER gráfico, matriz de trazabilidad requisito–API–pantalla–prueba y explicar el módulo IA. También debes grabar la sustentación de 7 minutos y publicar el enlace del prototipo. Los datos y polígonos incluidos son ficticios/demostrativos; sustituir por datos autorizados y geometrías reales antes de uso profesional.
+<img width="1886" height="977" alt="image" src="https://github.com/user-attachments/assets/056f31a7-ad41-4462-9999-0eae1ba482f0" />
+<img width="1872" height="982" alt="image" src="https://github.com/user-attachments/assets/1b6f5843-1c8e-4e40-a52d-381006751f68" />
+<img width="1897" height="955" alt="image" src="https://github.com/user-attachments/assets/661955af-7100-405d-b90c-4f1e3b76f964" />
+
+
+
